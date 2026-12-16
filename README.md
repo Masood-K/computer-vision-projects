@@ -1,45 +1,40 @@
-# Computer Vision Architecture Replications
+# Computer Vision: From CNNs to Transformers
 
-Implementations and study of computer vision architectures, progressing from CNNs to efficient models, attention and Vision Transformers. This is part of my broader **Robotics & AI** learning direction, with vision supporting robotic perception.
+I started by implementing convolutional networks for image classification, then explored efficient architectures and transfer learning. From there, I studied self-attention and built a Vision Transformer in PyTorch.
 
-**Status:** Ongoing implementations and study. This repository combines architecture implementations with pretrained-model experiments and transfer learning; not every model is implemented from scratch.
+[1. Convolutional networks](#1-convolutional-networks) · [2. Efficient CNNs and transfer learning](#2-efficient-cnns-and-transfer-learning) · [3. Attention and Transformers](#3-attention-and-transformers)
 
-## Notebook guide
+## 1. Convolutional networks
 
-| Area | Work represented in this repository |
-| --- | --- |
-| AlexNet | Architecture implementation and pretrained PyTorch experiments for flower classification |
-| VGG | TensorFlow/Keras architecture implementation and pretrained PyTorch/TensorFlow experiments |
-| GoogLeNet, ResNet and DenseNet | Pretrained-model experiments |
-| MobileNet | PyTorch architecture implementation and pretrained-model experiments |
-| EfficientNet and NASNet | Pretrained-model experiments |
-| SqueezeNet | Architecture implementations, modified variants and pretrained-model experiments |
-| Attention | Self-attention study and implementation |
-| Vision Transformer | ViT architecture implementation using PyTorch and MNIST |
-| Transfer learning | Fine-tuning, differential learning rates and learning-rate scheduling |
-| Neural network foundations | Linear models, activation functions and overfitting experiments |
+Start with the flower-classification notebooks. The AlexNet and VGG implementations show how convolution, pooling and the classifier fit together. The pretrained-model notebooks are separate experiments, not from-scratch implementations.
 
-The descriptions above identify notebook scope, not benchmark claims or proof that every experiment has been fully validated.
+| Start here | What I worked on |
+| :--- | :--- |
+| [AlexNet-style CNN](Alexnet/NN_with_alexnet_for_5flowers.ipynb) | Implemented and trained a Keras model for five flower classes. |
+| [VGG-style CNN](VGGNet/NN_with_tf_scratch_vgg_for_5flower.ipynb) | Implemented VGG-style convolutional blocks and trained the model in Keras. |
+| [GoogLeNet](GoogLeNet/) · [ResNet](ResNet/) · [DenseNet](DenseNet/) | Explored pretrained CNNs for flower classification. |
 
-## Explore the work
+## 2. Efficient CNNs and transfer learning
 
-- [CNN foundations: AlexNet](Alexnet/)
-- [VGG](VGGNet/) · [GoogLeNet](GoogLeNet/) · [ResNet](ResNet/) · [DenseNet](DenseNet/)
-- [MobileNet](MobileNet/) · [EfficientNet](EfficientNet/) · [SqueezeNet](SqueezeNet/) · [NASNet](NASNet/)
-- [Self-attention notebook](Attention%20Mechanism/Self_Attention.ipynb)
-- [Vision Transformer notebook](ViT/Coding_ViT_architecture_using_pytorch_MNIST.ipynb)
-- [Transfer learning experiments](Transfer%20Learning/)
+- [MobileNet in PyTorch](MobileNet/NN_with_pytorch_mobilenet_scratch_for_5flowers.ipynb): implemented depthwise-separable convolutions and trained on five flower classes. [See the pretrained MobileNet experiment](MobileNet/NN_with_pytorch_mobilenet_pretrained_for_5flowers.ipynb).
+- [SqueezeNet](SqueezeNet/): implemented Fire modules and studied modified architectures and pretrained models.
+- [EfficientNet](EfficientNet/) and [NASNet](NASNet/): explored pretrained models.
+- [Transfer learning](Transfer%20Learning/): experimented with frozen feature extractors, fine-tuning, differential learning rates and learning-rate schedules.
 
-## Working with the notebooks
+## 3. Attention and Transformers
 
-Open the relevant notebook in Jupyter and review its imports, dataset paths and training configuration before running it. Flower-classification experiments use the `flower_images/` directory; the ViT notebook targets MNIST. Dataset paths may need adjustment for your environment.
+- [Self-attention in PyTorch](Attention%20Mechanism/Self_Attention.ipynb): implemented the attention calculation and inspected its outputs on a small example.
+- [Vision Transformer on MNIST](ViT/Coding_ViT_architecture_using_pytorch_MNIST.ipynb): built patch embeddings, Transformer encoder blocks using PyTorch’s multi-head attention, and a classification head. The saved 10-epoch run reports **98.16% accuracy** on MNIST’s test split, which the notebook evaluates after each epoch. This is a notebook result, not a separate final benchmark.
 
-Pretrained-model experiments may require downloading model weights. Hardware, package versions and training settings affect reproducibility. No shared, version-pinned environment or common benchmark is specified in this README.
+## How to explore
 
-## Tools
+Open the notebooks in Jupyter. Some flower-classification notebooks were written for Colab and point to a Drive path; update those paths to your local `flower_images/` folders. The ViT notebook downloads MNIST through torchvision. Some pretrained-model notebooks also download weights. There is no common benchmark or pinned environment across all notebooks.
 
-Python · PyTorch/torchvision · TensorFlow/Keras · Jupyter Notebook
+<details>
+<summary>Neural network foundations</summary>
 
-## Related work
+[Linear image classifier](Linear_NN_for_images.ipynb) · [Activation functions](NN_with_act_for_images.ipynb) · [Overfitting experiments](NN_with_overfit_tech_for_images.ipynb)
 
-[Portfolio](https://masood-patan.vercel.app) · [Ground Heat PINNs research](https://github.com/Masood-K/Ground_heat_pinns) · [Profile](https://github.com/Masood-K)
+</details>
+
+[Portfolio](https://masood-patan.vercel.app) · [Ground Heat PINNs](https://github.com/Masood-K/Ground_heat_pinns) · [GitHub profile](https://github.com/Masood-K)
