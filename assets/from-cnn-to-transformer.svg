@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="name detail">
+<title id="name">Two ways to classify images</title>
+<desc id="detail">AlexNet-style CNN: convolve and pool a flower image before choosing a class. Vision Transformer: split an MNIST digit into patches and use self-attention before choosing a digit class.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6" fill="none" stroke="#9cb1b8" stroke-width="1"/></marker></defs>
+<rect width="960" height="360" rx="22" fill="#13252f"/>
+<g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<text x="34" y="46" fill="#f4f4ed" font-size="29" font-weight="700">Two ways to classify images</text><text x="34" y="93" fill="#fac58a" font-size="16" font-weight="700" letter-spacing="1">01  ·  ALEXNET-STYLE CNN</text><rect x="34" y="108" width="272" height="84" rx="13" fill="#203640"/>
+  <rect x="49" y="127" width="4" height="46" rx="2" fill="#fac58a"/>
+  <text x="65" y="144" fill="#f4f4ed" font-size="21" font-weight="700">227 × 227 RGB</text>
+  <text x="65" y="170" fill="#c6d5d9" font-size="15">Flower image</text><path d="M314 150h21" stroke="#9cb1b8" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="344" y="108" width="272" height="84" rx="13" fill="#203640"/>
+  <rect x="359" y="127" width="4" height="46" rx="2" fill="#fac58a"/>
+  <text x="375" y="144" fill="#f4f4ed" font-size="21" font-weight="700">Convolve + pool</text>
+  <text x="375" y="170" fill="#c6d5d9" font-size="15">Five convolutional layers</text><path d="M624 150h21" stroke="#9cb1b8" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="654" y="108" width="272" height="84" rx="13" fill="#203640"/>
+  <rect x="669" y="127" width="4" height="46" rx="2" fill="#fac58a"/>
+  <text x="685" y="144" fill="#f4f4ed" font-size="21" font-weight="700">Classify</text>
+  <text x="685" y="170" fill="#c6d5d9" font-size="15">Five flower classes</text><text x="34" y="224" fill="#82d8c6" font-size="16" font-weight="700" letter-spacing="1">02  ·  VISION TRANSFORMER</text><rect x="34" y="239" width="272" height="84" rx="13" fill="#203640"/>
+  <rect x="49" y="258" width="4" height="46" rx="2" fill="#82d8c6"/>
+  <text x="65" y="275" fill="#f4f4ed" font-size="21" font-weight="700">28 × 28 grayscale</text>
+  <text x="65" y="301" fill="#c6d5d9" font-size="15">Handwritten digit</text><path d="M314 281h21" stroke="#9cb1b8" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="344" y="239" width="272" height="84" rx="13" fill="#203640"/>
+  <rect x="359" y="258" width="4" height="46" rx="2" fill="#82d8c6"/>
+  <text x="375" y="275" fill="#f4f4ed" font-size="21" font-weight="700">Patch + attend</text>
+  <text x="375" y="301" fill="#c6d5d9" font-size="15">16 patches and self-attention</text><path d="M624 281h21" stroke="#9cb1b8" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="654" y="239" width="272" height="84" rx="13" fill="#203640"/>
+  <rect x="669" y="258" width="4" height="46" rx="2" fill="#82d8c6"/>
+  <text x="685" y="275" fill="#f4f4ed" font-size="21" font-weight="700">Classify</text>
+  <text x="685" y="301" fill="#c6d5d9" font-size="15">Ten digit classes</text></g></svg>
