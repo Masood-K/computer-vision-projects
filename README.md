@@ -8,7 +8,7 @@ I started by implementing convolutional networks for image classification, then 
 
 - [`convolutions/`](convolutions/README.md): CNN implementations, pretrained CNN experiments and transfer learning.
 - [`transformers/`](transformers/README.md): self-attention and the Vision Transformer.
-- [`flower_images/`](flower_images/): shared flower-classification dataset. General neural-network notebooks and OpenCV are separate from these two tracks.
+- [`flower_images/`](flower_images/): shared flower-classification dataset. General neural-network notebooks remain at the repository root.
 
 ## 1. Convolutional networks
 
