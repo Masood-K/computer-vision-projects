@@ -64,7 +64,15 @@ Start with the flower-classification notebooks. The AlexNet and VGG implementati
 
 ## How to explore
 
-Open the notebooks in Jupyter. Some flower-classification notebooks were written for Colab and point to a Drive path; update those paths to your local `flower_images/` folders. The ViT notebook downloads MNIST through torchvision. Some pretrained-model notebooks also download weights. There is no common benchmark or pinned environment across all notebooks. The notebooks moved without changing their code or saved outputs. [Open the layout before the move](https://github.com/Masood-K/computer-vision-projects/tree/cbf4ba8d527e68300b190b7aed934f971e3a2b44) if you need an old notebook path.
+Install JupyterLab in an isolated Python environment and launch it from the checkout root:
+```bash
+python -m pip install jupyterlab matplotlib
+python -m jupyter lab
+```
+
+Install the framework used by the notebook you open: `python -m pip install torch torchvision` for PyTorch notebooks (choose compatible builds for your CPU/GPU), or `python -m pip install tensorflow` for TensorFlow/Keras notebooks. Start with a fresh kernel and run cells in order. See [CNN setup and dataset paths](convolutions/README.md#run-a-notebook). The ViT notebook downloads MNIST through torchvision, and pretrained-model notebooks may need network access for weights.
+
+The outputs and plots are historical and remain unchanged. Notebook environments are not pinned or uniformly retested, and the saved results are not a common benchmark. [Original file layout](https://github.com/Masood-K/computer-vision-projects/tree/cbf4ba8d527e68300b190b7aed934f971e3a2b44).
 
 <details>
 <summary>Neural network foundations</summary>
